@@ -1,0 +1,19 @@
+# Local credentials — use Secrets.example.h as a template
+flight-software/Secrets.h
+
+# Build / IDE
+.pio/
+.vscode/
+*.elf
+*.bin
+*.hex
+.DS_Store
+Thumbs.db
+
+# Python ground vision
+ground-vision/.venv/
+ground-vision/__pycache__/
+**/__pycache__/
+*.pyc
+.Python
+
